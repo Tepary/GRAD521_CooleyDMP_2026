@@ -14,6 +14,7 @@ mutation showed no significant effects on lifespan, brood size assays, or on the
 uncovered that nlp-16 influences oxidative stress defenses, based on changes in stress-response
 marker gcs-1/GCS(h) and a clear shift in protein aggregation (polyglutamine [polyQ] 44 model
 of oxidative stress in the intestine).
+
 Dataset 1: Behavioral and Count Data
 The data that was created for connecting the biological pathway to a physiological
 outcome has come in a variety of forms. For most behavioral assays, the data sets that I have
@@ -24,6 +25,7 @@ sets and any similar ones that are produced are expedited to be a maximum of 1GB
 following analysis. These datasets are stored in several locations; the first is in the OSU cloud
 using Microsoft Teams. The second location is within my lab notebook as a physical copy of the
 original handwritten text, and finally, the data is stored on an external hard drive.
+
 Dataset 2: Cloning Metadata
 The next data type that I have is cloning metadata, as this is data that is unlikely to end up
 in any final manuscript or projects. This includes data used to make a variety of transcriptional
@@ -34,6 +36,7 @@ sequencing data files, I also have gel electrophoresis images from a Bio-Rad ima
 stored as the original scan files and as TIFs in teams and on the imaging computer’s hard drive.
 In total, for any one project/gene reporter, I would expect that the total combined sequencing
 files and images would be less than 1 GB.
+
 Dataset 3: Confocal Imaging Data
 This leads to the final and largest data type, Leica confocal images and their associated
 processed image files. These are photos taken of the worms that I create, and they look at a
@@ -90,7 +93,7 @@ could be removed if space is needed, but it is a less reliable backup system. Ou
 stores the data from the people in the lab, so if a person leaves or graduates, their data will
 remain within the lab and with the PI in the cloud on our backup storage locations.
 
-# Data standards and metadata
-# storage and security
-# Access and data sharing 
-# Archiving and preservation 
+# Data Standards and Metadata
+# Storage and Security
+# Access and Data Sharing 
+# Archiving and Preservation 
